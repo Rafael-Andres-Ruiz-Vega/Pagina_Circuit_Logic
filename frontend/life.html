@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Hoja de vida | Circuit Logic</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <img src="img/logo.png" alt="Circuit Logic" class="logo">
+
+  <div class="container">
+    <h1>Hoja de vida del equipo</h1>
+
+    <!-- 🔹 Botón volver -->
+    <button id="backButton">⬅ Volver al dashboard</button>
+
+    <!-- 🔹 Botón cerrar sesión -->
+    <button style="margin-left: 10px;" onclick="logout()">Cerrar sesión</button>
+
+    <p><strong>Serial:</strong> <span id="serial">Cargando...</span></p>
+    <p><strong>Marca:</strong> <span id="brand">Cargando...</span></p>
+    <p><strong>Modelo:</strong> <span id="model">Cargando...</span></p>
+
+    <h3>Imágenes del equipo</h3>
+    <div id="equipmentImages" style="display:flex; flex-wrap:wrap; gap:10px;"></div>
+
+    <h2>Mantenimientos</h2>
+    <ul id="maintenanceList">
+      <li>Cargando...</li>
+    </ul>
+
+    <div id="newMaintenanceForm" class="section" style="display:none;">
+      <h3>Agregar nuevo mantenimiento</h3>
+
+      <input type="date" id="dateIn" placeholder="Fecha ingreso" /><br>
+      <input type="text" id="failure" placeholder="Falla" /><br>
+      <input type="text" id="diagnosis" placeholder="Diagnóstico" /><br>
+      <input type="text" id="workDone" placeholder="Trabajo realizado" /><br>
+      <input type="text" id="technician" placeholder="Técnico" /><br>
+
+
+      <button onclick="createMaintenance()">Guardar mantenimiento</button>
+      <p id="maintenanceMessage"></p>
+    </div>
+
+    <button id="downloadPDF">Descargar hoja de vida (PDF)</button>
+
+  </div>
+
+  <script src="js/life.js"></script>
+</body>
+</html>

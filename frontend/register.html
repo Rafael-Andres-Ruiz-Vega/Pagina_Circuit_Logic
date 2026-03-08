@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Registro Cliente</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <img src="img/logo.png" alt="Circuit Logic" class="logo">
+  <div class="container">
+    <h1>Registro Cliente</h1>
+
+    <input type="text" id="name" placeholder="Nombre completo - (obligatorio)" />
+    <input type="email" id="email" placeholder="Email - (obligatorio)" />
+    <input type="password" id="password" placeholder="Contraseña - (obligatorio)" />
+
+    <hr>
+
+    <input type="text" id="companyName" placeholder="Nombre de la empresa -OBLIGATORIO- (si no tiene empresa ponga (NA))" />
+    <input type="text" id="phone" placeholder="Teléfono - (obligatorio)" />
+    <input type="text" id="address" placeholder="Dirección" />
+
+    <button onclick="register()">Registrarme</button>
+    <button onclick="goToLogin()">Volver al login</button>
+
+    <p id="error"></p>
+  </div>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

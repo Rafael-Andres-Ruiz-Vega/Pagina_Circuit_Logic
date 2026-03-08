@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registrar Admin</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <img src="img/logo.png" alt="Circuit Logic" class="logo">
+  <div class="container">
+    <h1>Registrar nuevo administrador</h1>
+
+    <input type="text" id="name" placeholder="Nombre">
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Contraseña">
+    <button onclick="createAdmin()">Crear Admin</button>
+
+    <p id="message"></p>
+  </div>
+
+  <script>
+    const API_URL = "http://localhost:3000";
+    const token = localStorage.getItem("token");
+
+    async function createAdmin() {
+      const name = document.getElementById("name").value;
+      const email = document.getElementById("email").value;
+      const password = document.getElementById("password").value;
+      const message = document.getElementById("message");
+
+      try {
+        const response = await fetch(`${API_URL}/api/auth/register-admin`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Authorization": `Bearer ${token}`
+          },
+          body: JSON.stringify({ name, email, password })
+        });
+
+        const data = await response.json();
+
+        if (!response.ok) throw new Error(data.message);
+
+        message.style.color = "green";
+        message.textContent = "Administrador creado correctamente";
+
+      } catch (error) {
+        message.style.color = "red";
+        message.textContent = error.message;
+      }
+    }
+  </script>
+</body>
+</html>

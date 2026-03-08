@@ -1,0 +1,240 @@
+/* =========================
+RESET
+========================= */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+}
+
+/* =========================
+BODY
+========================= */
+body{
+
+  background: linear-gradient(135deg,#0f2a66,#1e4ed8,#2563eb);
+
+  min-height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  color:#333;
+}
+
+/* =========================
+LOGO
+========================= */
+.logo{
+  position:fixed;
+  top:25px;
+  left:25px;
+  width:140px;
+  opacity:0.95;
+}
+
+/* =========================
+CONTENEDOR PRINCIPAL
+========================= */
+.container{
+
+  width:90%;
+  max-width:900px;
+
+  background:white;
+
+  padding:45px;
+
+  border-radius:14px;
+
+  box-shadow:0 20px 50px rgba(0,0,0,0.25);
+
+  text-align:center;
+
+  animation:fadeIn 0.6s ease;
+}
+
+/* =========================
+TITULOS
+========================= */
+h1{
+  color:#1e40af;
+  margin-bottom:25px;
+}
+
+h2{
+  color:#2563eb;
+  margin-top:25px;
+  margin-bottom:15px;
+}
+
+h3{
+  color:#2563eb;
+  margin-bottom:10px;
+}
+
+/* =========================
+INPUTS
+========================= */
+input,
+select{
+
+  width:100%;
+
+  padding:13px;
+
+  margin-top:10px;
+  margin-bottom:15px;
+
+  border-radius:8px;
+
+  border:2px solid #dbeafe;
+
+  font-size:15px;
+
+  transition:all .2s ease;
+}
+
+input:focus,
+select:focus{
+
+  border-color:#2563eb;
+
+  outline:none;
+
+  box-shadow:0 0 6px rgba(37,99,235,0.3);
+}
+
+/* =========================
+BOTONES
+========================= */
+button{
+
+  background:linear-gradient(135deg,#2563eb,#1e40af);
+
+  color:white;
+
+  border:none;
+
+  padding:12px 22px;
+
+  border-radius:8px;
+
+  font-size:14px;
+
+  margin:6px;
+
+  cursor:pointer;
+
+  transition:all .25s ease;
+
+  box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+
+button:hover{
+
+  transform:translateY(-2px);
+
+  background:linear-gradient(135deg,#1e40af,#1e3a8a);
+
+  box-shadow:0 8px 18px rgba(0,0,0,0.2);
+}
+
+/* =========================
+SECCIONES
+========================= */
+.section{
+
+  margin-top:30px;
+
+  padding-top:20px;
+
+  border-top:1px solid #eee;
+}
+
+/* =========================
+CARDS GENERALES
+========================= */
+.card{
+
+  background:#f8fbff;
+
+  border:1px solid #e3edff;
+
+  border-left:6px solid #2563eb;
+
+  padding:18px;
+
+  border-radius:10px;
+
+  margin-bottom:15px;
+
+  text-align:left;
+
+  transition:all .2s;
+}
+
+.card:hover{
+
+  transform:scale(1.02);
+
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* =========================
+EQUIPOS CLIENTE GRID
+========================= */
+#availableEquipments{
+
+  display:grid;
+
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+
+  gap:15px;
+
+  margin-top:15px;
+}
+
+/* =========================
+CHECKBOX
+========================= */
+label{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:10px;
+
+  justify-content:center;
+}
+
+/* =========================
+MENSAJES
+========================= */
+#message,
+#error{
+
+  margin-top:12px;
+
+  font-weight:500;
+}
+
+/* =========================
+ANIMACION
+========================= */
+@keyframes fadeIn{
+
+  from{
+    opacity:0;
+    transform:translateY(10px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+
+}

@@ -1,0 +1,14 @@
+# variables de entorno
+.env
+
+# dependencias
+node_modules/
+
+# archivos subidos por usuarios
+uploads/
+
+# logs
+*.log
+
+# sistema
+.DS_Store

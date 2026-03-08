@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard | Circuit Logic</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<img src="img/logo.png" alt="Circuit Logic" class="logo">
+
+<div class="container">
+  <h1>Panel Circuit Logic</h1>
+  <button onclick="logout()">Cerrar sesión</button>
+
+  <!-- Sección para admins -->
+  <div id="adminSection" class="section" style="display:none;">
+    <button onclick="goRegisterAdmin()">➕ Registrar nuevo admin</button>
+  </div>
+  <!-- BOTONES DE CONTROL -->
+<div class="section">
+
+  <button onclick="showRentalEquipments()">Equipos de alquiler</button>
+
+  <button onclick="showRentalRequests()">Ver solicitudes</button>
+
+</div>
+
+<!-- PANEL EQUIPOS DE ALQUILER -->
+<div id="rentalPanel" class="section" style="display:none;">
+  <h2>Equipos de alquiler</h2>
+  <div id="rentalList"></div>
+</div>
+
+<!-- PANEL SOLICITUDES -->
+<div id="requestsPanel" class="section" style="display:none;">
+  <h2>Solicitudes de alquiler de clientes</h2>
+  <div id="rentalRequests"></div>
+</div>
+  <!-- Buscar hoja de vida -->
+  <div class="section">
+    <h2>Consultar hoja de vida</h2>
+    <input type="text" id="serialSearch" placeholder="Serial del equipo" />
+    <button onclick="goLife()">Buscar</button>
+  </div>
+
+  <!-- Agregar nuevo equipo -->
+  <div class="section">
+    <h2>Agregar nuevo equipo</h2>
+    <button onclick="toggleForm()">Agregar Equipo</button>
+
+    <div id="formContainer" style="display:none; margin-top:15px;">
+      <input type="text" id="serial" placeholder="Serial" />
+      <input type="text" id="brand" placeholder="Marca" />
+      <input type="text" id="model" placeholder="Modelo" />
+      <input type="file" id="images" accept="image/*" multiple />
+      <label><input type="checkbox" id="forRent">Equipo para alquiler</label>
+      <select id="rentStatus"> <option value="available">Disponible</option>
+      <option value="occupied">Ocupado</option>
+      </select>
+      <button onclick="createEquipment()">Guardar</button>
+      <p id="message"></p>
+    </div>
+  </div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
